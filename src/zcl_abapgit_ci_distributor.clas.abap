@@ -289,7 +289,7 @@ CLASS zcl_abapgit_ci_distributor IMPLEMENTATION.
 
     " Get results as JSON and HTML
     TRY.
-        DATA(lo_json) = zcl_abapgit_ajson=>create_empty( ).
+        DATA(lo_json) = zcl_abapgit_ajson=>new( ).
 
         lo_json->set(
           iv_path = '/'
