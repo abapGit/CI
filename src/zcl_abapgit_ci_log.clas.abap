@@ -344,7 +344,7 @@ CLASS zcl_abapgit_ci_log IMPLEMENTATION.
     DATA li_json TYPE REF TO zif_abapgit_ajson.
 
     TRY.
-        li_json = zcl_abapgit_ajson=>create_empty( ).
+        li_json = zcl_abapgit_ajson=>new( ).
         li_json->keep_item_order( ).
         li_json->set(
           iv_path = '/'
